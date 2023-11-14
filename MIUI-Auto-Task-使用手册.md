@@ -22,7 +22,7 @@
     2.1 若使用 `config.env` 作为配置文件，需要挂载到容器 `/srv/config.env`
 ```
 docker run -d \
--v /path/to/config.yaml:/srv/config.yaml \
+-v /path/to/config.yaml:/srv/data/config.yaml \
 o1si/miui-auto-tasks:latest
 ```
 **注意**：默认将于每天 04:00 进行签到  
