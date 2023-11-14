@@ -90,26 +90,26 @@ ONEPUSH:
   账户ID，并非账户用户名或手机号
 - password  
   账户的密码，也可以是其 MD5 哈希
-- cookies
+- cookies  
   账户的Cookie，可以自己手动抓取填写，也可以由程序在登陆后获取
 - user_agent  
   登录小米账户的浏览器 User-Agent  
   可用此 [工具](https://tool.chinaz.com/useragent) 查看当前浏览器的 User-Agent  
-- Check_In 
+- Check_In  
   社区成长值签到，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
-- Browse_User_Page
+- Browse_User_Page  
   社区浏览个人主页10秒，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
-- Browse_Post 
+- Browse_Post  
   社区浏览帖子10秒，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
 - Thumb_Up  
   点赞帖子，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
 - Browse_Special_Page  
   社区在活动期间可能会出现限时的“浏览指定专题页”任务，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
-- Board_Follow
+- Board_Follow  
   社区可能会出现限时的“加入圈子”任务，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
-- carrot_pull
+- carrot_pull  
   社区拔萝卜，启用功能意味着你愿意自行承担相关风险。如需启用，将 `false` 改为 `true`
-- ONEPUSH
+- ONEPUSH  
   推送相关配置，详情请见 [推送参数](#推送参数)
 
 **注意**：一般情况下，本脚本只会执行登录账号和社区的基本操作。根据社区相关规定，使用脚本功能有可能导致封号
