@@ -20,11 +20,10 @@
 ### Docker
 1. 拉取镜像  
     `docker pull o1si/miui-auto-tasks:latest`
-2. 编辑 `config.yaml` 配置文件，挂载到容器 `/srv/config.yaml` 并运行  
-    2.1 若使用 `config.env` 作为配置文件，需要挂载到容器 `/srv/config.env`
+2. 编辑 `config.yaml` 配置文件，挂载到容器 `/srv/data/config.yaml` 并运行  
 ```
 docker run -d \
--v /path/to/config.yaml:/srv/data/config.yaml \
+-v $PWD/config.yaml:/srv/data/config.yaml \
 o1si/miui-auto-tasks:latest
 ```
 **注意**：默认将于每天 04:00 进行签到  
@@ -37,8 +36,8 @@ o1si/miui-auto-tasks:latest
 
 ``` Docker
 docker run -d \
--v /path/to/config.yaml:/srv/config.yaml \
--v /path/to/crontab:/var/spool/cron/crontabs/root \
+-v $PWD/config.yaml:/srv/config.yaml \
+-v $PWD/crontab:/var/spool/cron/crontabs/root \
 o1si/miui-auto-tasks:latest
 ```
 
