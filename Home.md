@@ -52,7 +52,7 @@ o1si/miui-auto-tasks:latest
 ql repo https://github.com/0-8-4/miui-auto-tasks.git miuitask|firstrun utils|init utils|config master py|yaml|sh
 ```
 
-3. 在青龙面板的`定时任务`中运行名称为 `MIUI-Auto-Task 环境配置` 的任务，查看日志检查确定成功后即可进行下一步
+3. 在青龙面板的`定时任务`中运行名称为 `MIUI-Auto-Task 环境配置` 的任务，查看日志检查确定成功后即可**禁用**然后进行下一步
 
 4. 在青龙面板的`脚本管理`中点击 `0-8-4_miui-auto-tasks_master` 文件夹，选中位于 `data` 下的 `config.yaml` 文件，参照本Wiki的配置文件释义进行编辑并保存
 
